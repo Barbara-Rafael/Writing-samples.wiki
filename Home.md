@@ -17,6 +17,7 @@ Here is my table.
 ## Heading 2 - Adding files and Images
 
 
-### Heading 3
+### Heading 3 - Adding a Mail Link
+[brrafael.123@gmail.com](mailto:brrafael.123@gmail.com)
 
 Welcome to the Writing-samples wiki!
